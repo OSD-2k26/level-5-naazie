@@ -1,2 +1,3 @@
 artifact created
 from beta
+from gamma
